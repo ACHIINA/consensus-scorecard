@@ -1,12 +1,12 @@
 {
   "nikkei225": {
-    "value": 60517.11,
-    "as_of": "2026-12-24",
+    "value": 60334.93,
+    "as_of": "2026-12-25",
     "source": "Yahoo Finance ^N225"
   },
   "sp500": {
-    "value": 7378.44,
-    "as_of": "2026-12-23",
+    "value": 7430.93,
+    "as_of": "2026-12-24",
     "source": "Yahoo Finance ^GSPC"
   },
   "topix": {
@@ -14,20 +14,20 @@
     "as_of": "2026-12-24",
     "source": "Yahoo Finance Japan 998405.T"
   },
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "usdjpy": {
-    "value": 161.77,
-    "as_of": "2026-12-24",
+    "value": 161.88,
+    "as_of": "2026-12-25",
     "source": "Yahoo Finance JPY=X"
   },
   "nasdaq_composite": {
-    "value": 25028.96,
-    "as_of": "2026-12-23",
+    "value": 25187.15,
+    "as_of": "2026-12-24",
     "source": "Yahoo Finance ^IXIC"
   },
   "nasdaq100": {
-    "value": 27865.04,
-    "as_of": "2026-12-23",
+    "value": 28003.51,
+    "as_of": "2026-12-24",
     "source": "Yahoo Finance ^NDX"
   }
 }
